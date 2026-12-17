@@ -6,7 +6,7 @@ Built with n8n, Supabase, OpenAI and Telegram. Runs in the restaurant's own acco
 
 ![The Today screen: tonight's bookings, the busiest day, reviews, stock and what needs attention](images/today.png)
 
-> **This repository is a presentation.** It shows what the product does and what it can access. It contains no code. The complete package will be available on [Druve](https://druve.ai).
+> **This repository is a presentation.** It shows what the product does and what it can access. It contains no code. Want to see it work, or have it set up in your restaurant? [Book a free 30-minute call](https://neolithai.agency/contact#book).
 
 ## What the agents do
 
